@@ -1,0 +1,19 @@
+[Unit]
+Description=Zero-One (Flipper One UI for CardputerZero)
+Conflicts=lightdm.service
+After=lightdm.service
+
+[Service]
+Type=simple
+User=cardputerzero
+Group=cardputerzero
+SupplementaryGroups=video input
+Environment=ZO_USER=cardputerzero
+Environment=ZO_FB=/dev/fb0
+Environment=NODE_OPTIONS=--max-old-space-size=192
+WorkingDirectory=/usr/share/APPLaunch/apps/zero-one
+ExecStartPre=+/usr/share/APPLaunch/apps/zero-one/helper.sh pre
+ExecStart=/usr/bin/node /usr/share/APPLaunch/apps/zero-one/runtime/zero-one.js
+ExecStopPost=+/usr/share/APPLaunch/apps/zero-one/helper.sh post
+Restart=no
+TimeoutStopSec=3
