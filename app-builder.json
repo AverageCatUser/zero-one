@@ -1,0 +1,32 @@
+{
+  "package_name": "zero-one",
+  "version": "0.5.0",
+  "app_name": "Zero-One",
+  "bin_name": "launch.sh",
+  "description": "Unofficial Flipper One UI runner for CardputerZero",
+  "store": {
+    "summary": "Run the Flipper One interface full screen on your CardputerZero",
+    "description": "Zero-One runs the open-development Flipper One UI on the CardputerZero, stretched to the full 320x170 screen with the orange backlight look. On first launch it downloads the UI from Flipper Devices' public GitHub repository (flipperdevices/flipperone-testing), so Wi-Fi is needed once.\n\nWhile it runs it takes over the screen in place of the stock launcher. To go back, choose M5Stack UI in Menu > Boot Menu, or hold ESC for 2 seconds.\n\nWorks on real hardware with no Caps: Wi-Fi manager (scan, connect, saved networks), Ethernet and routing info, battery, disk info, reboot, sound test and volume, voice recorder (WAV), internet radio, screen brightness and auto-off. Many Flipper One screens are still Flipper's own design mockups.\n\nKeys: F/Z/X/C = D-pad, OK = OK, ESC = Back, TAB = app switcher, Fn+1..5 = soft keys, Fn+6 = stretch/pixel-perfect, Fn+7 = screen color.\n\nUnofficial community project by CyberMeow. Not affiliated with or endorsed by Flipper Devices. Flipper and Flipper One are trademarks of their owner.",
+    "categories": ["System Tools"],
+    "screenshots": [
+      "store/screenshots/1-first-launch.png",
+      "store/screenshots/2-settings.png",
+      "store/screenshots/3-voice-recorder.png",
+      "store/screenshots/4-wifi.png"
+    ],
+    "icon": "store/icon.png",
+    "license": "MIT",
+    "source_repo": "https://github.com/AverageCatUser/zero-one",
+    "author": { "github": "AverageCatUser", "display_name": "CyberMeow" },
+    "share_code": "ZONE",
+    "permissions": {
+      "camera": false,
+      "microphone": true,
+      "imu": false,
+      "network": true,
+      "additional_hardware": false,
+      "background_service": true,
+      "external_display": false
+    }
+  }
+}
